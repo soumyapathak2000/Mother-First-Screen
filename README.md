@@ -47,10 +47,8 @@ https://drive.google.com/file/d/1dbAs8KWiAPq6lYKqeosiuj8jWkgMWETv/view?usp=drive
 4. **Monitor:** responses are stored and summarised so that supervisors can see counts without personal details.
 
 ## Tools used
-- App: [add the technology you used, for example HTML/JavaScript, Python or Flutter]
-- Excel (Power Query) and Power BI for the synthetic dataset workflow
-- A generative AI assistant (translation drafting only): [name it]
-- Canva / PowerPoint for the presentation; GitHub for the repository
+- A generative AI assistant [Claude]
+- PowerPoint for the presentation; GitHub for the repository
 
 ## Sustainable Development Goals
 - **SDG 3 – Good Health and Well-being** (primary): targets 3.4 (mental health) and 3.8 (universal health coverage).
