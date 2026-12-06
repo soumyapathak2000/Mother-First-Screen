@@ -42,7 +42,7 @@ Depression in pregnancy and after childbirth is common but often goes unrecognis
 *Note: if your app code and screenshots are in folders with different names, edit the two rows above so they match your repository.*
 
 ## Demo video
-[Paste your video link here]
+https://drive.google.com/file/d/1dbAs8KWiAPq6lYKqeosiuj8jWkgMWETv/view?usp=drive_link
 
 ## How the app works (simple steps)
 1. **Screen:** the worker picks a language and, after consent, records the ten EPDS answers.
@@ -78,5 +78,3 @@ Depression in pregnancy and after childbirth is common but often goes unrecognis
 - Upadhyay RP et al. Postpartum depression in India: a systematic review and meta-analysis. *Bulletin of the WHO*, 2017.
 - Fisher J et al. Prevalence and determinants of common perinatal mental disorders in women in low- and lower-middle-income countries. *Bulletin of the WHO*, 2012.
 - Press Information Bureau, Ministry of Health and Family Welfare. Tele-MANAS marks two years, 10 October 2024.
-
-Full list: `knowledge_base/references.md` and the project report.
