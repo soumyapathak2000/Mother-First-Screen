@@ -34,12 +34,8 @@ Depression in pregnancy and after childbirth is common but often goes unrecognis
 | `Final_Project_Report_Mother_First_Screen.docx` | Final project report (December) |
 | `October_Report_AICW.docx` | Earlier October project report (planning stage) |
 | `Soumya Pathak_AICW Prject ppt.pptx` | Project presentation (PPT) |
-| `Project_Implementation/` | App code and how to run it  *(see note below)* |
-| `Project_Snapshots/` | Screenshots of the app  *(see note below)* |
 | `dataset/` | Synthetic practice dataset (620 fictional records) and data dictionary |
 | `knowledge_base/` | References, screening and referral protocol, ethics and responsible use |
-
-*Note: if your app code and screenshots are in folders with different names, edit the two rows above so they match your repository.*
 
 ## Demo video
 https://drive.google.com/file/d/1dbAs8KWiAPq6lYKqeosiuj8jWkgMWETv/view?usp=drive_link
