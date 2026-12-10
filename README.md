@@ -47,7 +47,7 @@ https://drive.google.com/file/d/1dbAs8KWiAPq6lYKqeosiuj8jWkgMWETv/view?usp=drive
 4. **Monitor:** responses are stored and summarised so that supervisors can see counts without personal details.
 
 ## Tools used
-- A generative AI assistant [Claude]
+- Claude code 
 - PowerPoint for the presentation; GitHub for the repository
 
 ## Sustainable Development Goals
